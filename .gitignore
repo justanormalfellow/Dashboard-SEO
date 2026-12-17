@@ -1,0 +1,52 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Ambientes virtuais ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Secrets / variáveis de ambiente ---
+.env
+.env.*
+*.key
+*.pem
+
+# --- Dados gerados pelo scrapper / cache ---
+*.csv
+*.parquet
+*.json
+*.db
+*.sqlite
+*.sqlite3
+historico.db
+cache/
+data/
+dados/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- MISC ---
+.github/modernize/.runtime/agent-hooks
